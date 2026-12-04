@@ -53,6 +53,7 @@ import com.doidoi.reptilelog.domain.GreetingPeriod
 import com.doidoi.reptilelog.ui.BottomBarSpace
 import com.doidoi.reptilelog.ui.Routes
 import com.doidoi.reptilelog.ui.components.EntryCard
+import com.doidoi.reptilelog.ui.components.GeckoArt
 import com.doidoi.reptilelog.ui.components.IconBadge
 import com.doidoi.reptilelog.ui.components.PetAvatar
 import com.doidoi.reptilelog.ui.components.Pill
@@ -190,7 +191,8 @@ private fun HeroCard(isToday: Boolean, date: LocalDate, petName: String, photo: 
                     Pill(stringResource(R.string.kind_climate) + " · " + climate, Palette.Card, Palette.TextPrimary)
                 }
             }
-            PetAvatar(photo, 120.dp, bg = Color(0x33FFFFFF))
+            if (photo == null) GeckoArt(Modifier.size(width = 150.dp, height = 120.dp))
+            else PetAvatar(photo, 120.dp, bg = Color(0x33FFFFFF))
         }
     }
 }

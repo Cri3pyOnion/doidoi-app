@@ -76,7 +76,7 @@ fun ReptileLogRoot(container: AppContainer) {
     val showBar = tabs.any { it.route == route } || route == null
 
     Box(Modifier.fillMaxSize().background(Palette.Background)) {
-        NavHost(nav, startDestination = Routes.OVERVIEW, modifier = Modifier.fillMaxSize()) {
+        NavHost(nav, startDestination = Routes.OVERVIEW, modifier = Modifier.fillMaxSize().navigationBarsPadding()) {
             composable(Routes.OVERVIEW) { OverviewScreen(container, onOpenEntry = { nav.navigate(it) }) }
             composable(Routes.PET) { PetScreen(container) }
             composable(Routes.HISTORY) { HistoryScreen(container, onOpenEntry = { nav.navigate(it) }) }

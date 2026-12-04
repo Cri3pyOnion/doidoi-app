@@ -16,8 +16,10 @@ import androidx.core.content.ContextCompat
 import com.doidoi.reptilelog.MainActivity
 import com.doidoi.reptilelog.R
 import com.doidoi.reptilelog.ReptileLogApp
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.launch
 import java.time.LocalTime
 import java.time.ZonedDateTime
 
@@ -77,12 +79,21 @@ class ReminderScheduler(private val context: Context) {
         }
 
         /** Re-arm from stored settings (after an alarm fires, reboot or app update). */
-        fun rescheduleFromSettings(context: Context) {
+        suspend fun rescheduleFromSettings(context: Context) {
             val app = context.applicationContext as ReptileLogApp
             val settings = app.container.settings
-            val (enabled, time) = runBlocking { settings.reminderEnabled.first() to settings.reminderTime.first() }
+            val enabled = settings.reminderEnabled.first()
+            val time = settings.reminderTime.first()
             val s = ReminderScheduler(context)
             if (enabled) s.schedule(time) else s.cancel()
+        }
+
+        /** Run [block] off the main thread while keeping the receiver alive (goAsync). */
+        fun BroadcastReceiver.runAsync(block: suspend () -> Unit) {
+            val pending = goAsync()
+            CoroutineScope(Dispatchers.IO).launch {
+                try { block() } finally { pending.finish() }
+            }
         }
     }
 }
@@ -91,7 +102,7 @@ class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action != ReminderScheduler.ACTION_REMIND) return
         ReminderScheduler.showNotification(context)
-        ReminderScheduler.rescheduleFromSettings(context)
+        with(ReminderScheduler) { runAsync { rescheduleFromSettings(context) } }
     }
 }
 
@@ -99,7 +110,7 @@ class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         when (intent.action) {
             Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED ->
-                ReminderScheduler.rescheduleFromSettings(context)
+                with(ReminderScheduler) { runAsync { rescheduleFromSettings(context) } }
         }
     }
 }

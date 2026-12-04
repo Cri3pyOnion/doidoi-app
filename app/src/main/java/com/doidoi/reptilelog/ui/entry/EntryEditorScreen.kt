@@ -368,7 +368,8 @@ private fun <T> Segmented(options: List<T>, selected: T, label: @Composable (T) 
                 selected = o == selected,
                 onClick = { onSelect(o) },
                 shape = SegmentedButtonDefaults.itemShape(i, options.size),
-            ) { Text(label(o), maxLines = 1) }
+                icon = {},
+            ) { Text(label(o), maxLines = 1, style = MaterialTheme.typography.bodyMedium) }
         }
     }
 }
