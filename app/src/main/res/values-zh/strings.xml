@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_pet_name">doidoi</string>
+    <string name="default_pet_species">豹纹守宫</string>
+    <string-array name="default_feeders">
+        <item>蟋蟀</item>
+        <item>杜比亚</item>
+        <item>面包虫</item>
+        <item>大麦虫</item>
+    </string-array>
+    <string name="reminder_channel">每日提醒</string>
+    <string name="reminder_text">今天记录 doidoi 了吗？喂食 / 排便 / 温湿度</string>
+
+    <string name="tab_overview">概览</string>
+    <string name="tab_pet">守宫</string>
+    <string name="tab_history">过往</string>
+    <string name="tab_supplies">耗材</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="kind_feeding">喂食</string>
+    <string name="kind_poop">排便</string>
+    <string name="kind_shed">换皮</string>
+    <string name="kind_climate">温湿度</string>
+    <string name="kind_note">备注</string>
+
+    <string name="none">无</string>
+    <string name="shed_pre">蓝眼期</string>
+    <string name="shed_complete">完整</string>
+    <string name="shed_stuck">卡皮</string>
+    <string name="poop_normal">正常</string>
+    <string name="poop_abnormal">异常</string>
+    <string name="tag_appetite_good">食欲好</string>
+    <string name="tag_appetite_poor">食欲差</string>
+    <string name="tag_pushed_hide">推躲避屋</string>
+    <string name="tag_active">活跃</string>
+    <string name="tag_hiding">一直躲着</string>
+    <string name="sex_unknown">未知</string>
+    <string name="sex_male">公</string>
+    <string name="sex_female">母</string>
+
+    <string name="err_empty">至少填写一项才能保存</string>
+    <string name="err_count">请输入 0–999 的整数</string>
+    <string name="err_eaten_without_offered">请先填写喂了几只</string>
+    <string name="err_eaten_exceeds">吃掉的不能比喂的多</string>
+    <string name="err_number">不是有效的数字</string>
+    <string name="err_temp_range">温度需在 −10 到 60 °C 之间</string>
+    <string name="err_humidity_range">湿度需在 0 到 100 % 之间</string>
+    <string name="err_future">时间不能晚于现在</string>
+    <string name="err_note_long">备注太长了</string>
+
+    <string name="fmt_offered">喂 %1$d 只</string>
+    <string name="fmt_eaten">吃 %1$d</string>
+    <string name="fmt_left">剩 %1$d</string>
+    <string name="refused">不吃</string>
+    <string name="calcium">钙粉</string>
+    <string name="vitamin">维他命粉</string>
+    <string name="fmt_temp">%1$.1f°C</string>
+    <string name="fmt_humidity">%1$d%%</string>
+    <string name="more">更多</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="save">保存</string>
+    <string name="back">返回</string>
+
+    <string name="new_entry">新记录</string>
+    <string name="edit_entry">编辑记录</string>
+    <string name="delete_entry_q">删除这条记录？</string>
+    <string name="date_time">日期和时间</string>
+    <string name="feeder_type">饲料</string>
+    <string name="feeder_none">未指定</string>
+    <string name="offered">喂了几只</string>
+    <string name="eaten">吃了几只</string>
+    <string name="climate_hint">选填 — 温湿度计到货后再填</string>
+    <string name="temperature">温度</string>
+    <string name="humidity">湿度</string>
+    <string name="note_hint">食欲、行为、其他情况…</string>
+
+    <string name="greeting_morning">早上好</string>
+    <string name="greeting_afternoon">下午好</string>
+    <string name="greeting_evening">晚上好</string>
+    <string name="today">今天</string>
+    <string name="today_care">今日照料</string>
+    <string name="day_care">这天的记录</string>
+    <string name="tap_to_log">点一下记录</string>
+    <string name="stock_ok">库存充足</string>
+    <string name="fmt_low_stock">%1$s：只剩 %2$d %3$s</string>
+    <string name="recent_activity">最近动态</string>
+    <string name="day_entries">当天记录</string>
+    <string name="no_entries">还没有记录</string>
+    <string name="fmt_fed">吃了 %1$d / %2$d</string>
+    <string name="not_fed">未喂食</string>
+
+    <string name="prev_month">上个月</string>
+    <string name="next_month">下个月</string>
+    <string name="month_pattern">yyyy年M月</string>
+    <string name="filter">筛选</string>
+    <string name="all">全部</string>
+    <string name="no_entries_month">这个月还没有记录</string>
+    <string name="fmt_items">%1$d 项</string>
+
+    <string name="last_feeding">上次喂食</string>
+    <string name="last_shed">上次换皮</string>
+    <string name="last_poop">上次排便</string>
+    <string name="last_30_days">近 30 天</string>
+    <string name="fmt_stats30">喂 %1$d 只 · 吃 %2$d 只 · 拒食 %3$d 次</string>
+    <string name="fmt_rate">进食率 %1$d%%</string>
+    <string name="latest_climate">最新温湿度</string>
+    <string name="fmt_total_entries">共 %1$d 条记录</string>
+    <string name="fmt_days_ago">%1$d 天前</string>
+    <string name="fmt_age_years">%1$d 岁 %2$d 个月</string>
+    <string name="fmt_age_months">%1$d 个月大</string>
+    <string name="fmt_home_days">到家 %1$d 天</string>
+    <string name="tap_change_photo">点照片更换</string>
+    <string name="edit_pet">编辑守宫资料</string>
+    <string name="pet_name">名字</string>
+    <string name="pet_species">品种 / 品系</string>
+    <string name="hatch_date">出壳日期</string>
+    <string name="acquired_date">到家日期</string>
+
+    <string name="add_supply">添加耗材</string>
+    <string name="edit_supply">编辑耗材</string>
+    <string name="supplies_hint">饲料虫、钙粉、维他命、垫材… 数量手动更新。</string>
+    <string name="no_supplies">还没有耗材 — 点 + 添加</string>
+    <string name="low_stock">库存低</string>
+    <string name="supply_name">名称</string>
+    <string name="quantity">数量</string>
+    <string name="unit">单位</string>
+    <string name="low_threshold">低于或等于此数量时提醒</string>
+
+    <string name="feeder_types">饲料种类</string>
+    <string name="add_feeder">添加饲料种类</string>
+    <string name="daily_reminder">每日提醒</string>
+    <string name="change_time">修改时间</string>
+    <string name="data">数据</string>
+    <string name="data_hint">所有数据只保存在这台手机。卸载或换手机前请先导出备份。</string>
+    <string name="export_backup">导出备份 (JSON)</string>
+    <string name="import_backup">导入备份</string>
+    <string name="export_csv">导出记录 (CSV)</string>
+    <string name="import_warning">会用备份文件里的数据覆盖当前所有记录。继续吗？</string>
+    <string name="import_confirm">覆盖</string>
+    <string name="about">关于</string>
+    <string name="fmt_version">版本 %1$s</string>
+    <string name="privacy_note">无需账号，无联网权限，无云端。除非你导出，数据不会离开这台手机。</string>
+    <string name="msg_exported">已保存</string>
+    <string name="msg_export_failed">无法保存文件</string>
+    <string name="msg_imported">已导入 %1$d 条记录</string>
+    <string name="msg_import_not_backup">这不是 doidoi 的备份文件</string>
+    <string name="msg_import_newer">这个备份来自更新版本的 App，请先更新</string>
+    <string name="msg_import_corrupt">文件损坏或无效，数据未做任何改动。</string>
+    <string name="msg_import_too_large">文件太大了</string>
+    <string name="msg_notification_denied">通知被关闭了 — 请在系统设置里允许 doidoi 记录 发送通知</string>
+</resources>
