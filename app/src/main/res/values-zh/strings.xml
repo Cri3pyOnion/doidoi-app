@@ -76,6 +76,15 @@
     <string name="temperature">温度</string>
     <string name="humidity">湿度</string>
     <string name="note_hint">食欲、行为、其他情况…</string>
+    <string name="editor_title_new">doidoi 今天怎么样？</string>
+    <string name="editor_title_edit">改一下这条记录</string>
+    <string name="editor_sub">发生了什么就填什么，每项都可以留空</string>
+    <string name="feeding_sub">今天吃了什么？</string>
+    <string name="dusting">裹了</string>
+    <string name="shed_sub">有没有换新衣服？</string>
+    <string name="poop_sub">便便检查</string>
+    <string name="note_sub">心情、食欲、可爱瞬间</string>
+    <string name="save_record">保存记录</string>
 
     <string name="greeting_morning">早上好</string>
     <string name="greeting_afternoon">下午好</string>

@@ -77,6 +77,15 @@
     <string name="temperature">Temperature</string>
     <string name="humidity">Humidity</string>
     <string name="note_hint">Appetite, behaviour, anything else…</string>
+    <string name="editor_title_new">How\'s doidoi today?</string>
+    <string name="editor_title_edit">Fix this record</string>
+    <string name="editor_sub">Only fill in what happened — every part is optional</string>
+    <string name="feeding_sub">What was on the menu?</string>
+    <string name="dusting">Dusted with</string>
+    <string name="shed_sub">Any new skin?</string>
+    <string name="poop_sub">Bathroom check</string>
+    <string name="note_sub">Mood, appetite, cute moments</string>
+    <string name="save_record">Save record</string>
 
     <string name="greeting_morning">Good morning</string>
     <string name="greeting_afternoon">Good afternoon</string>

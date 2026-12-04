@@ -7,6 +7,7 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.test.core.app.ApplicationProvider
 import com.doidoi.reptilelog.AppContainer
@@ -47,10 +48,13 @@ class ScreensTest {
 
     @Test fun editorLeftoverLineUpdates() {
         rule.setContent { DoidoiTheme { EntryEditorScreen(container(), 0, null, null) {} } }
-        rule.onNodeWithTag("offered").let { } // container
-        rule.onAllNodesWithText("Offered")[0].performTextInput("5")
-        rule.onAllNodesWithText("Eaten")[0].performTextInput("2")
-        rule.onNodeWithTag("leftover").assertIsDisplayed()
+        rule.onNodeWithText("How's doidoi today?").assertExists()
+        rule.onNodeWithTag("offered").performTextInput("5")
+        rule.onNodeWithTag("eaten").performTextInput("2")
+        rule.onNodeWithTag("leftover").assertExists()
         rule.onNodeWithText("Left 3").assertExists()
+        rule.onNodeWithTag("eaten").performTextClearance()
+        rule.onNodeWithTag("eaten").performTextInput("0")
+        rule.onNodeWithText("Refused").assertExists()
     }
 }

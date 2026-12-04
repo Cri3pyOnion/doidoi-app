@@ -29,6 +29,10 @@ object Palette {
     val Danger = Color(0xFFE5484D)
     val Gecko = Color(0xFFF5B83D)
     val GeckoSpot = Color(0xFF6B4A2B)
+    val GeckoOrange = Color(0xFFEE8A35)
+    val GeckoBrown = Color(0xFF5A2E1E)
+    val Cream = Color(0xFFFFF6EC)
+    val CreamDeep = Color(0xFFFFE3C4)
 }
 
 private val colors = lightColorScheme(
