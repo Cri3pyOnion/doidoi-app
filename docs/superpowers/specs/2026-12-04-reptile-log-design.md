@@ -25,7 +25,7 @@ A personal Android app to keep a care log for **one** reptile. All data stays on
 1. **Date** (and time; defaults to now, editable, multiple entries per day allowed)
 2. **Feeding**: feeder type, how many offered (几只), dusted with calcium (钙粉) yes/no, vitamin powder (维他命粉) yes/no
 3. **Eaten / left over**: how many eaten; leftover = offered − eaten; eaten = 0 with offered > 0 means "refused" (不吃)
-4. **Shed (换皮)**: none / pre-shed (蓝眼期) / complete / stuck (卡皮)
+4. **Shed (换皮)**: none / pre-shed (脱皮期) / complete / stuck (卡皮)
 5. **Poop (排便)**: none / normal / abnormal
 6. **Temperature °C / humidity %**: optional; hygrometer not bought yet, so both may stay empty forever
 7. **Notes (备注)**: quick tags (appetite good, appetite poor, pushed the hide (推躲避屋), active, hiding) plus free text

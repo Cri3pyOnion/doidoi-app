@@ -6,7 +6,7 @@ A private care log for one leopard gecko (doidoi), for Android. Everything stays
 - **Date & time** (several entries per day are fine)
 - **Feeding** — feeder type (蟋蟀 / 杜比亚 / 面包虫 / 大麦虫, editable), how many offered, calcium (钙粉) / vitamin (维他命粉) dusting
 - **Eaten / left** — leftover is calculated; eaten 0 = 不吃 (refused)
-- **Shed (换皮)** — none / 蓝眼期 / complete / 卡皮
+- **Shed (换皮)** — none / 脱皮期 / complete / 卡皮
 - **Poop (排便)** — none / normal / abnormal
 - **Temperature / humidity** — optional, for when the thermo-hygrometer arrives
 - **Notes (备注)** — quick tags (食欲好 / 食欲差 / 推躲避屋 / 活跃 / 一直躲着) + free text
